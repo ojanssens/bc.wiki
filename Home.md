@@ -35,7 +35,7 @@ Note: We intend to discuss various solutions such as the ones listed below and p
 * Validate Once: Transactions that have been validated when entering a node’s memory pool do not need to be revalidated when included in a block (speeds up block validation).
 
 ### Phase 3 (Q3-Q4)
-##### Make the block size limit dynamic**
+##### Make the block size limit dynamic
 
 Note: This phase will only happen when miners & companies confirm Phase 2 successfully addressed their blocksize concerns.
 
