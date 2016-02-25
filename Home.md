@@ -2,7 +2,6 @@ Note: This is our initial roadmap proposal. We will run this by miners, companie
 
 ## Bitcoin Classic 2016 Roadmap
 
-
 The Bitcoin Classic team will help realize Satoshi’s vision of making Bitcoin scale into a global peer to peer cash system, and not just a settlement network. We believe on-chain scaling is crucial for the long term health of Bitcoin. On-chain scaling maximizes transaction volume, whose fees are needed to replace miner rewards on the medium to long term scale.
 
 Our preferred strategy for on-chain scaling, is to eliminate the need for blocks to be synced within seconds. We will implement solutions that make continuous block syncing possible. Instead of transmitting the data for a new block all at once when it is found, we can significantly optimize current bandwidth by sending data during the full ten-minute interval between blocks.
@@ -26,6 +25,8 @@ Note: We intend to discuss various solutions such as the ones listed below and p
 * Reduce the effect of block propagation times on orphan rates (lost miner income)
 * De-emphasize block size as an obstacle for scaling and open up potential for on-chain transaction throughput gains using several improvements (listed below).
 * Optimizations for bandwidth constrained nodes via improvements to the P2P layer
+
+Note: We intend to discuss various solutions such as the ones listed below and pick the best ones.
 
 * Parallel validation of blocks (theoretically reduces the profitability of excessive-sized block attacks).
 * Headers-first mining (largely nullifies excessive-sized block attacks).
