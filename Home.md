@@ -9,7 +9,7 @@ This will enable the Bitcoin network to scale to significant new levels, without
 
 
 ### Phase 1 (Q1-Q2) 
-### Urgently resolve issue of blocks being almost full
+#### Urgently resolve issue of blocks being almost full
 
 * Implement BIP 109: Raise block size limit from 1MB to 2MB.
 * Hard fork with 75% activation threshold (750 of 1000 blocks), 28 day activation grace period.
