@@ -15,7 +15,7 @@ This will enable the Bitcoin network to scale to significant new levels, without
 * Hard fork with 75% activation threshold (750 of 1000 blocks), 28 day activation grace period.
 * Software based on Bitcoin Core implementation 0.11.2 and 0.12.0.
 
-Note: 0.11.2 is already finished and available for download here.
+Note: 0.11.2 is already finished and available for download [here](https://bitcoinclassic.com/).
 
 ### Phase 2 (Q2-Q3)
 Eliminate the need for blocks to be sent within seconds
@@ -39,13 +39,13 @@ Make the block size limit dynamic
 
 Note: This phase will only happen when miners & companies confirm Phase 2 successfully addressed their blocksize concerns.
 
-* Use a variation of Steven Pair’s/BitPay proposal. Validation cost of a block must be less than a small multiple of the average cost over the last difficulty adjustment period
+* Use a variation of Steven Pair’s/BitPay [proposal](https://medium.com/@spair/a-simple-adaptive-block-size-limit-748f7cbcfb75#.2r47u4jfc). Validation cost of a block must be less than a small multiple of the average cost over the last difficulty adjustment period
 * Simplified version of Segregated Witness from Core, when it is available
 
 
 ### Technical details
 
-A more technical version of the roadmap can be found here
+A more technical version of the roadmap can be found [here](https://github.com/bitcoinclassic/documentation/blob/master/roadmap/technical2016.md)
 
 
 ### Conference
