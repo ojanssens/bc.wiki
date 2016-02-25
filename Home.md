@@ -18,7 +18,7 @@ This will enable the Bitcoin network to scale to significant new levels, without
 Note: 0.11.2 is already finished and available for download [here](https://bitcoinclassic.com/).
 
 ### Phase 2 (Q2-Q3)
-### Eliminate the need for blocks to be sent within seconds
+##### Eliminate the need for blocks to be sent within seconds
 
 Note: We intend to discuss various solutions such as the ones listed below and pick the best ones.
 
@@ -35,7 +35,7 @@ Note: We intend to discuss various solutions such as the ones listed below and p
 * Validate Once: Transactions that have been validated when entering a node’s memory pool do not need to be revalidated when included in a block (speeds up block validation).
 
 ### Phase 3 (Q3-Q4)
-### Make the block size limit dynamic
+**Make the block size limit dynamic**
 
 Note: This phase will only happen when miners & companies confirm Phase 2 successfully addressed their blocksize concerns.
 
