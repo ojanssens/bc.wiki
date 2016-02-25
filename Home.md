@@ -1,6 +1,6 @@
 Note: This is our initial roadmap proposal. We will run this by miners, companies and users for feedback, before it is finalized.
 
-Bitcoin Classic 2016 Roadmap
+# Bitcoin Classic 2016 Roadmap
 
 
 The Bitcoin Classic team will help realize Satoshi’s vision of making Bitcoin scale into a global peer to peer cash system, and not just a settlement network. We believe on-chain scaling is crucial for the long term health of Bitcoin. On-chain scaling maximizes transaction volume, whose fees are needed to replace miner rewards on the medium to long term scale.
